@@ -20,7 +20,7 @@ Personal portfolio of **Moazzam Ali Javed**, Labeling & Packaging Coordinator, E
 | `style.css` | Base styles and components |
 | `responsive.css` | Tablet and mobile breakpoints |
 | `script.js` | Mobile menu, active nav, scroll reveal, contact form |
-| `dp.jpeg` | Profile picture |
+| `dp.jpg` | Profile picture |
 | `Moazzam_Ali_Javed_CV.pdf` | CV downloaded by the Download CV button |
 
 ## Run locally
